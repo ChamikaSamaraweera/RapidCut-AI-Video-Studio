@@ -1,0 +1,47 @@
+# Changelog
+
+All notable releases of **RapidCUT — AI Video Studio** are documented here.
+
+---
+
+## [1.0.3] — 2026-12-20
+
+### Added
+- **Auto-Update Detection & In-App Update Alert** — RapidCUT automatically checks `ChamikaSamaraweera/RapidCut-AI-Video-Studio` on startup (and manually from **Home** version badge or **Settings → Engine & GPU → Software Updates**).
+- **One-Click Download & Install** — Update Alert modal displays version delta, release date, installer size, changelog notes, live download progress bar, **Skip This Version**, **Remind Me Later**, and **Download & Install Update**.
+- **Public Update Manifest Fallback** — Automatically falls back to `version.json` if GitHub's API rate limit is reached.
+- **Upgraded Sinhala & English Auto-Captions** —
+  - Speech pre-analysis (`silencedetect` + EQ, denoise, and loudnorm) before transcription.
+  - **Edited Timeline Dialogue** mode mixes active non-music/non-SFX tracks respecting mute/solo.
+  - **Gemini native audio** prioritized for Sinhala (`si`), **Sinhala + English (Mixed)** (`si-en`), Tamil (`ta`), and `auto`.
+  - **Groq Whisper** fallback upgraded to `whisper-large-v3` for non-English with `temperature: 0`, Sinhala priming prompt, hallucination filtering, and LLM Unicode cleanup.
+  - Native Windows **`Nirmala UI`** font rendering in both live preview and exported ASS subtitles.
+  - Added **Sinhala Bold Pop** caption preset and auto-switches Indic captions to `Nirmala UI`.
+
+---
+
+## [1.0.2] — 2026-12-20
+
+### Added
+- **Premiere-Style Matte Charcoal UI Theme** — Redesigned entire workspace with matte charcoal panels (`#0e0e0e` / `#1a1a1a`) and `#2d8cff` accent highlights.
+- **CapCut-Style Creative Pack** — Expanded to **24 categorized transitions**, **22 video effects**, and **30 In/Out/Combo animations**.
+
+### Fixed
+- **FFmpeg `colorbalance` Export Crash** — Added safe clamping and automatic Kelvin-to-unit temperature normalization so extreme AI color grades never abort export.
+
+---
+
+## [1.0.1] — 2026-12-20
+
+### Fixed
+- **Silent Media Import Failure on Fresh PCs** — Bundled `ffmpeg.exe` (`6.1.1-essentials`) and `ffprobe.exe` (`4.0.2`) directly inside the Windows installer with fallback probing and clear error toasts.
+
+---
+
+## [1.0.0] — 2026-12-18
+
+### Added
+- Initial public release of **RapidCUT — AI Video Studio** by Rapid Ceylon Cloud Solution.
+- Local-first multi-track timeline editor with double-buffered zero-black-screen playback.
+- Magic Edits, Local AI offline tools, AI Co-Editor (Gemini/Groq/Claude/OpenAI/Ollama), MCP Server, and Telegram remote control.
+- Official Rapid Ceylon branding, icons, and Windows NSIS installer.

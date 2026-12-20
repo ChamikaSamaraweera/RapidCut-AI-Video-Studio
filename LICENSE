@@ -1,0 +1,26 @@
+RapidCUT — AI Video Studio
+Binary Distribution License & Terms of Use
+
+Copyright (c) 2026 Rapid Ceylon Cloud Solution. All Rights Reserved.
+
+This public repository provides compiled Windows installer binaries, release
+notes, update manifests, and user documentation for RapidCUT — AI Video Studio.
+
+Permitted Use:
+- You may download, install, and use the official RapidCUT installer binaries
+  published in this repository for personal or commercial video editing.
+
+Restrictions:
+- The source code of RapidCUT is proprietary and confidential and is not
+  distributed under an open-source license.
+- You may not reverse engineer, decompile, disassemble, or redistribute modified
+  versions of the installer or application without written permission from
+  Rapid Ceylon Cloud Solution.
+
+Third-Party Components:
+- RapidCUT bundles FFmpeg and FFprobe binaries (ffmpeg-static / ffprobe-static)
+  and open-source runtime libraries under their respective licenses.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
