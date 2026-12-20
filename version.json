@@ -1,10 +1,10 @@
 {
-    "version":  "1.0.3",
-    "releaseName":  "RapidCUT v1.0.3",
-    "releaseNotes":  "- Auto-Update Detection with startup Update Alert modal, direct download \u0026 install, skip/later options, and manual check\n- Upgraded Sinhala, Sinhala+English (Mixed), Tamil \u0026 English Auto-Captions with speech pre-analysis, timeline dialogue extraction, Gemini native audio priority, Groq whisper-large-v3 fallback with hallucination filtering, and native Windows Nirmala UI rendering\n- Includes Premiere-style matte charcoal UI, 24 transitions, 22 effects, 30 animations, bundled FFmpeg/FFprobe, and colorbalance crash fix",
-    "publishedAt":  "2026-12-20T16:20:56Z",
-    "releaseUrl":  "https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/tag/v1.0.3",
-    "downloadUrl":  "https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/download/v1.0.3/RapidCUT.Setup.1.0.3.exe",
-    "assetName":  "RapidCUT.Setup.1.0.3.exe",
-    "assetSizeBytes":  133000525
+    "version":  "1.0.4",
+    "releaseName":  "RapidCUT v1.0.4",
+    "releaseNotes":  "- New: Remote Animated Seasonal Banners (Christmas banner live with twinkling fairy lights, snowfall \u0026 animated tree/gifts; future seasons switch automatically without updating the app!)\n- Includes Auto-Updater, upgraded Sinhala/English/Tamil AI Captions (Gemini priority + Nirmala UI), Premiere-style UI, 24 transitions, 22 effects, 30 animations, and bundled FFmpeg/FFprobe",
+    "publishedAt":  "2026-12-20T16:56:38Z",
+    "releaseUrl":  "https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/tag/v1.0.4",
+    "downloadUrl":  "https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/download/v1.0.4/RapidCUT.Setup.1.0.4.exe",
+    "assetName":  "RapidCUT.Setup.1.0.4.exe",
+    "assetSizeBytes":  133008138
 }

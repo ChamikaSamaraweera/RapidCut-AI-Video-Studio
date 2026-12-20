@@ -9,7 +9,7 @@ Download the latest Windows installer from the [GitHub Releases page](https://gi
 
 ## 2. Run Setup
 
-1. Double-click **`RapidCUT Setup 1.0.3.exe`**.
+1. Double-click **`RapidCUT Setup 1.0.4.exe`**.
 2. If **Windows Defender SmartScreen** appears (*"Windows protected your PC"*), click **More info → Run anyway**. This appears because the installer is not yet signed with a paid EV code-signing certificate.
 3. Choose your installation directory (optional) and click **Install**.
 4. Desktop and Start Menu shortcuts for **RapidCUT** are created automatically.
@@ -27,7 +27,7 @@ RapidCUT automatically checks this repository shortly after launch:
 - When a newer version is released, an **Update Available** alert appears showing the version jump, installer size, and release notes.
 - Click **Download & Install Update** to download the installer in-app with live progress and launch the upgrade automatically.
 - You can also click **Skip This Version**, **Remind Me Later**, or disable startup checks under **Settings → Engine & GPU → Software Updates**.
-- To check manually at any time, click the **`v1.0.3`** badge on the Home screen or click **Check for Updates Now** in Settings.
+- To check manually at any time, click the **`v1.0.4`** badge on the Home screen or click **Check for Updates Now** in Settings.
 
 ## 5. Updating Over an Existing Version
 

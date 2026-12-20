@@ -4,6 +4,14 @@ All notable releases of **RapidCUT — AI Video Studio** are documented here.
 
 ---
 
+## [1.0.4] — 2026-12-20
+
+### Added
+- **Remote-Controlled Animated Seasonal Banners (Zero App Update Required)** — Home Screen now displays a live animated seasonal banner fetched from anners.json (with offline cache and built-in fallback).
+- **Animated Christmas Banner** — Festive pine/crimson gradient, twinkling top fairy lights, 3-layer CSS snowfall, glowing SVG Christmas tree with ornaments & gifts, and English + Sinhala (*"සුබ නත්තලක් වේවා!"*) greeting.
+- **Built-in Seasonal Themes** — Scheduled themes for **Christmas**, **New Year** (ireworks), **Avurudu** (lanterns), **Vesak** (lanterns), **Halloween** (sparkles), and **Promo/Studio** (confetti).
+
+---
 ## [1.0.3] — 2026-12-20
 
 ### Added
