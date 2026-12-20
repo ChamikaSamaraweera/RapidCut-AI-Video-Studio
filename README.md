@@ -26,7 +26,7 @@
 
 ## Download & Install
 
-**[Download RapidCUT Setup v1.0.4 (Windows x64)](https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/latest)**
+**[Download RapidCUT Setup v1.0.5 (Windows x64)](https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/latest)**
 
 - **No separate FFmpeg installation required** — `ffmpeg.exe` and `ffprobe.exe` are bundled inside the installer.
 - **Built-in Auto-Updater** — RapidCUT automatically checks this repository when launched and notifies you when a new version is available so you can download and install updates in one click.
@@ -68,13 +68,13 @@
 | [AI & Integrations Setup](docs/AI_SETUP.md) | Configuring Gemini, Groq, Claude, OpenAI, Ollama, MCP Server, and Telegram |
 | [Troubleshooting & FAQ](docs/TROUBLESHOOTING.md) | Common questions, Sinhala fonts, GPU export, and update troubleshooting |
 | [Seasonal Banners](docs/SEASONAL_BANNERS.md) | Change or schedule Home Screen banners remotely (`banners.json`) with zero app updates |
-| [Changelog](CHANGELOG.md) | Full release history from `v1.0.0` to `v1.0.4` |
+| [Changelog](CHANGELOG.md) | Full release history from `v1.0.0` to `v1.0.5` |
 
 ---
 
 ## Quick Start
 
-1. Download and run **`RapidCUT Setup 1.0.4.exe`** from the [Releases page](https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/latest).
+1. Download and run **`RapidCUT Setup 1.0.5.exe`** from the [Releases page](https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/latest).
 2. Launch **RapidCUT** from the Desktop or Start Menu shortcut.
 3. Click **New Project** and choose `9:16` (Reels/Shorts/TikTok), `16:9` (YouTube), `1:1`, or `4:5`.
 4. Drag & drop your videos, images, and audio into the **Media** panel.

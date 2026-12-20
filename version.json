@@ -1,10 +1,10 @@
 {
-    "version":  "1.0.4",
-    "releaseName":  "RapidCUT v1.0.4",
-    "releaseNotes":  "- New: Remote Animated Seasonal Banners (Christmas banner live with twinkling fairy lights, snowfall \u0026 animated tree/gifts; future seasons switch automatically without updating the app!)\n- Includes Auto-Updater, upgraded Sinhala/English/Tamil AI Captions (Gemini priority + Nirmala UI), Premiere-style UI, 24 transitions, 22 effects, 30 animations, and bundled FFmpeg/FFprobe",
-    "publishedAt":  "2026-12-20T16:56:38Z",
-    "releaseUrl":  "https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/tag/v1.0.4",
-    "downloadUrl":  "https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/download/v1.0.4/RapidCUT.Setup.1.0.4.exe",
-    "assetName":  "RapidCUT.Setup.1.0.4.exe",
-    "assetSizeBytes":  133008138
+    "version":  "1.0.5",
+    "releaseName":  "RapidCUT v1.0.5",
+    "releaseNotes":  "- Redesigned Magic Edits into Auto Cut Studio: matte dark studio cards, 4-cell media pool strip, visual aspect ratio selector, target length pills, custom toggle switches, and pinned Build Auto Cut footer\n- Includes live animated Seasonal Banners (Christmas!), Auto-Updater, Sinhala/English/Tamil AI Captions, 24 transitions, 22 effects, 30 animations \u0026 bundled FFmpeg",
+    "publishedAt":  "2026-12-20T17:08:01Z",
+    "releaseUrl":  "https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/tag/v1.0.5",
+    "downloadUrl":  "https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/download/v1.0.5/RapidCUT.Setup.1.0.5.exe",
+    "assetName":  "RapidCUT.Setup.1.0.5.exe",
+    "assetSizeBytes":  133009373
 }

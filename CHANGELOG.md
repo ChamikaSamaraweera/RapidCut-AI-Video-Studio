@@ -4,6 +4,12 @@ All notable releases of **RapidCUT — AI Video Studio** are documented here.
 
 ---
 
+## [1.0.5] — 2026-12-20
+
+### Changed
+- **Redesigned Auto Cut Studio Panel** (formerly *Magic Edits*) — Clean matte dark layout with left-accent style cards, 4-cell Media Pool metric strip, visual aspect ratio selector (9:16, 16:9, 1:1, 4:5, 21:9), target length pill bar, custom toggle switches, and pinned **Build Auto Cut** action bar.
+
+---
 ## [1.0.4] — 2026-12-20
 
 ### Added
