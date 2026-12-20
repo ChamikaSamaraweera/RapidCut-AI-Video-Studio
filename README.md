@@ -67,6 +67,7 @@
 | [Features Overview](docs/FEATURES.md) | Transitions, effects, animations, Sinhala/English captions, color grading, and export |
 | [AI & Integrations Setup](docs/AI_SETUP.md) | Configuring Gemini, Groq, Claude, OpenAI, Ollama, MCP Server, and Telegram |
 | [Troubleshooting & FAQ](docs/TROUBLESHOOTING.md) | Common questions, Sinhala fonts, GPU export, and update troubleshooting |
+| [Seasonal Banners](docs/SEASONAL_BANNERS.md) | Change or schedule Home Screen banners remotely (`banners.json`) with zero app updates |
 | [Changelog](CHANGELOG.md) | Full release history from `v1.0.0` to `v1.0.3` |
 
 ---
