@@ -4,6 +4,11 @@ All notable releases of **RapidCUT — AI Video Studio** are documented here.
 
 ---
 
+## [1.0.7] - 2026-12-25
+
+### Added
+- **Animated AI Captions Loading Experience**: Upgraded the Generate AI Captions button with a diagonal shimmer sweep, spinning loader, live transcription stage indicator, 4-bar audio equalizer animation, and an animated progress bar with elapsed timer.
+- **Media Bin Folder Management & Drag-and-Drop**: Added inline folder rename (double-click or pencil button), safe folder delete (keeping media in All), per-folder media counts, drag-and-drop media moving between folders and All, and a 1-click folder selector on media cards.
 ## [1.0.6] — 2026-12-25
 
 ### Added

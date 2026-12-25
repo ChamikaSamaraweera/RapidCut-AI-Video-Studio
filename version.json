@@ -1,10 +1,10 @@
 {
-    "version":  "1.0.6",
-    "releaseName":  "RapidCUT v1.0.6",
-    "releaseNotes":  "- New: Per-setting Reset (↺) buttons across all Inspector tabs (Project, Basic, Color, Anim, Cutout, Speed, Audio, Layer) + double-click any slider to reset\n- Added Nirmala UI (Sinhala/Tamil) option in Layer Font Family selector\n- Includes Auto Cut Studio, Remote Animated Seasonal Banners, Auto-Updater, Sinhala/English/Tamil AI Captions, 24 transitions, 22 effects, 30 animations \u0026 bundled FFmpeg",
-    "publishedAt":  "2026-12-25T07:37:58Z",
-    "releaseUrl":  "https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/tag/v1.0.6",
-    "downloadUrl":  "https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/download/v1.0.6/RapidCUT.Setup.1.0.6.exe",
-    "assetName":  "RapidCUT.Setup.1.0.6.exe",
-    "assetSizeBytes":  133010759
+    "version":  "1.0.7",
+    "releaseName":  "RapidCUT v1.0.7",
+    "releaseNotes":  "## What\u0027s New in RapidCUT v1.0.7\n\n### ✨ Animated AI Captions Loading Experience\n- Upgraded the **Generate AI Captions** button with a diagonal shimmer sweep animation and spinning loader.\n- Live transcription stage feedback: `Extracting speech audio...` → `Analyzing speech regions...` → `Transcribing with AI...` → `Finalizing captions...`.\n- Added a 4-bar animated audio equalizer indicator and an indeterminate progress strip with an elapsed timer.\n\n### 📁 Media Bin Folder Management \u0026 Drag-and-Drop\n- **Rename folders inline:** Double-click any folder pill or click the hover **pencil** icon (`Enter` / ✓ to save, `Escape` / ✕ to cancel).\n- **Delete folders safely:** Click the hover **trash** icon to delete a folder while keeping all its media items safely in **All**.\n- **Per-folder media counts:** Each folder pill now shows how many media items it contains.\n- **Drag-and-drop between folders:** Drag media cards directly onto any folder pill to move them, or onto **All** to unfile them (keeping drag-to-timeline and external OS file drops intact).\n- **Quick-move selector:** When folders exist, each media card includes a compact folder dropdown for 1-click moving.",
+    "publishedAt":  "2026-12-25T07:55:30Z",
+    "releaseUrl":  "https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/tag/v1.0.7",
+    "downloadUrl":  "https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/download/v1.0.7/RapidCUT.Setup.1.0.7.exe",
+    "assetName":  "RapidCUT.Setup.1.0.7.exe",
+    "assetSizeBytes":  133013060
 }
