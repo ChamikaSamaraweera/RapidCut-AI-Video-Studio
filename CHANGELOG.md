@@ -4,6 +4,11 @@ All notable releases of **RapidCUT — AI Video Studio** are documented here.
 
 ---
 
+## [1.0.9] - 2026-12-25
+
+### Added
+- **Primary Local AI Caption Generator (100% Free Offline, Zero Python)**: Built-in whisper.cpp v1.9.2 (whisper-cli.exe ~8 MB) + selectable quantized GGML models (Small Q5 ~181 MB, Large-v3 Turbo Q5 ~547 MB for best Sinhala, Medium Q5 ~514 MB) downloaded once on demand with Sinhala UTF-8 multi-byte BPE protection.
+- **Secondary & Cloud Caption Engines**: ElevenLabs Scribe (scribe_v2) as secondary option, plus Azure AI Speech (si-LK), Groq Whisper, and OpenAI Whisper with explicit transparent Secondary/Backup failover (strict None by default).
 ## [1.0.8] - 2026-12-25
 
 ### Added
