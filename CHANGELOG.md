@@ -4,6 +4,13 @@ All notable releases of **RapidCUT — AI Video Studio** are documented here.
 
 ---
 
+## [1.0.6] — 2026-12-25
+
+### Added
+- **Per-Setting Reset (↺) Buttons** — Added individual reset buttons next to every setting (highlighted blue when modified) and double-click-to-reset on every slider across **Project**, **Basic**, **Color**, **Anim**, **Cutout**, **Speed**, **Audio**, and **Layer** tabs.
+- **Section Reset Headers & Nirmala UI Font Option** — Added section-level reset buttons on **Anim**, **Cutout**, **Speed**, **Audio**, and **Layer**, plus **Nirmala UI (Sinhala/Tamil)** in the font selector.
+
+---
 ## [1.0.5] — 2026-12-20
 
 ### Changed

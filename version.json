@@ -1,10 +1,10 @@
 {
-    "version":  "1.0.5",
-    "releaseName":  "RapidCUT v1.0.5",
-    "releaseNotes":  "- Redesigned Magic Edits into Auto Cut Studio: matte dark studio cards, 4-cell media pool strip, visual aspect ratio selector, target length pills, custom toggle switches, and pinned Build Auto Cut footer\n- Includes live animated Seasonal Banners (Christmas!), Auto-Updater, Sinhala/English/Tamil AI Captions, 24 transitions, 22 effects, 30 animations \u0026 bundled FFmpeg",
-    "publishedAt":  "2026-12-20T17:08:01Z",
-    "releaseUrl":  "https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/tag/v1.0.5",
-    "downloadUrl":  "https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/download/v1.0.5/RapidCUT.Setup.1.0.5.exe",
-    "assetName":  "RapidCUT.Setup.1.0.5.exe",
-    "assetSizeBytes":  133009373
+    "version":  "1.0.6",
+    "releaseName":  "RapidCUT v1.0.6",
+    "releaseNotes":  "- New: Per-setting Reset (↺) buttons across all Inspector tabs (Project, Basic, Color, Anim, Cutout, Speed, Audio, Layer) + double-click any slider to reset\n- Added Nirmala UI (Sinhala/Tamil) option in Layer Font Family selector\n- Includes Auto Cut Studio, Remote Animated Seasonal Banners, Auto-Updater, Sinhala/English/Tamil AI Captions, 24 transitions, 22 effects, 30 animations \u0026 bundled FFmpeg",
+    "publishedAt":  "2026-12-25T07:37:58Z",
+    "releaseUrl":  "https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/tag/v1.0.6",
+    "downloadUrl":  "https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/download/v1.0.6/RapidCUT.Setup.1.0.6.exe",
+    "assetName":  "RapidCUT.Setup.1.0.6.exe",
+    "assetSizeBytes":  133010759
 }
