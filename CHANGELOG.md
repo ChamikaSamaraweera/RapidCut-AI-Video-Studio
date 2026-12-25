@@ -4,6 +4,14 @@ All notable releases of **RapidCUT — AI Video Studio** are documented here.
 
 ---
 
+## [1.0.8] - 2026-12-25
+
+### Added
+- **Reliable Sinhala Captions (ElevenLabs Scribe & Azure Speech si-LK)**: Dedicated STT provider architecture with word-level timestamps, zero LLM hallucination, and strict error reporting (no silent fallback).
+- **Verified Timeline Insertion**: Captions panel and AI Co-Editor now share the same pipeline and canonical caption track, reading back verified timeline counts before reporting success.
+- **Free Zero-Python Vocal Separation & Backups**: Added native ONNX MDX-Net (Kim_Vocal_2.onnx, ~64 MB on-demand, zero Python), ElevenLabs Audio Isolation, 0 MB FFmpeg Vocal EQ backup, and optional local Demucs.
+- **Paste My Text + Tap-to-Sync**: Align pasted Sinhala script/lyrics to real audio word timings with automatic reliability checks and 1-click hand-off to Tap-to-Sync.
+- **Pro Caption Editing & Bundled Sinhala Font**: Max 2-line grapheme-safe cues (1-6s), trim/split/speed/reverse time mapping, Shift All Cues, undoable edge dragging, bundled Noto Sans Sinhala font for identical preview & export, UTF-8 SRT/VTT, and API keys kept out of frontend code.
 ## [1.0.7] - 2026-12-25
 
 ### Added
