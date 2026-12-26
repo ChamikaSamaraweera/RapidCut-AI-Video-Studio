@@ -4,6 +4,18 @@ All notable releases of **RapidCUT â€” AI Video Studio** are documented her
 
 ---
 
+## [1.0.12] - 2026-12-26
+
+### Changed
+- **Normal Delete + Ripple Delete:** Added side-by-side toolbar buttons (Normal Delete primary, Ripple Delete secondary).
+- **Green Shield Markers:** Replaced flag icons with green downward shield markers; click to select and press Delete/Backspace to remove.
+- **Natural Mouse-Wheel Scrolling:** Normal wheel scrolls left/right; Shift+wheel scrolls tracks up/down; Ctrl/Alt+wheel zooms.
+- **Razor Blade Icon:** Updated Razor Tool (C) to a blade icon while keeping Scissors on Split at Playhead (Ctrl+K).
+- **Cleaner Toolbar & Sequence Header:** Moved +V/+A buttons into the sticky Sequence header and removed All, Note, Agent, and right-side Magnet buttons (Ctrl+A still selects all).
+
+### Fixed
+- **Playhead Layering:** Fixed z-index stacking so the blue playhead line and cap stay cleanly behind sticky track headers when scrolling horizontally.
+
 ## [1.0.11] - 2026-12-26
 
 ### Fixed

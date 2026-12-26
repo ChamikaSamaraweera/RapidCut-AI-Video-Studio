@@ -1,10 +1,10 @@
 {
-    "version":  "1.0.11",
-    "releaseName":  "RapidCUT v1.0.11",
-    "releaseNotes":  "## What\u0027s New in RapidCUT v1.0.11\n\n### UI Polish\n- **Left Studio Navigation Rail Fix:** Widened the vertical icon rail and clamped tab button labels so longer labels like **Transitions** and **Templates** always sit cleanly inside their border boxes with zero overflow.\n\n### Also Included (from v1.0.10)\n- **Premiere Pro-Style Timeline Overhaul** with resizable panel, marquee drag selection, `Ctrl+A`, multi-clip drag, left tool dock (`V/A/B/C/R/H/T`), live 60fps SMPTE timecode, track stack with target badges, audio volume rubberbands, markers, shortcuts modal, and stereo `dB` Audio Level Meter.\n- **CapCut-Style Visual Gallery Preview Cards** (paused mid-effect by default, hover to play) for **Transitions (24)**, **Clip Motion Animations (In/Out/Combo)**, **Text Presets (28)**, and **AI Motion Graphics (18)**.\n- **18 AI Motion Graphics + YouTube Creator Suite** (`YT Subscribe + Bell`, `Like · Share · Sub`, `Channel Lower Third`, `Watch Next Card`, `Sub Milestone Plaque`, `Bell Alert Pop`) with live 60fps rendering, FFmpeg ASS export burning, and editable Channel Name \u0026 `@Handle`.\n- **Fixed Player Fullscreen \u0026 Popovers** for Playback Quality (`Full / Half / Quarter`) and Aspect Ratio with uniform aspect-ratio scaling.",
-    "publishedAt":  "2026-12-26T16:03:24Z",
-    "releaseUrl":  "https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/tag/v1.0.11",
-    "downloadUrl":  "https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/download/v1.0.11/RapidCUT.Setup.1.0.11.exe",
-    "assetName":  "RapidCUT.Setup.1.0.11.exe",
-    "assetSizeBytes":  214993399
+    "version":  "1.0.12",
+    "releaseName":  "RapidCUT v1.0.12",
+    "releaseNotes":  "## What\u0027s New in RapidCUT v1.0.12\n\n### Premiere Pro-Style Timeline Polish\n- **Normal Delete (Primary) + Ripple Delete (Secondary):** Side-by-side toolbar buttons (`Delete` removes clip/marker leaving a gap; `Shift+Delete` closes the gap).\n- **Green Shield Markers:** Replaced the flag icon with a green Premiere-style downward shield marker on both the toolbar and ruler. Click any marker to select it and press `Delete` / `Backspace` (or right-click) to remove.\n- **Natural Mouse-Wheel Scrolling:** Normal mouse wheel scrolls horizontally left/right; `Shift + Mouse Wheel` scrolls tracks vertically up/down (with full Windows Chromium support); `Ctrl` / `Alt + Wheel` zooms.\n- **Razor Blade Icon:** Updated the **Razor Tool (C)** in the left tool dock to a razor blade icon while keeping the **Scissors** icon on **Split at Playhead (`Ctrl+K`)**.\n- **Cleaner Toolbar \u0026 Header Layout:** Moved **`+V` / `+A`** track buttons into the sticky **`Sequence`** header cell and removed the `All`, `Note`, `Agent`, and right-side `Magnet` buttons from the timeline toolbar (`Ctrl+A` still selects all unlocked clips).\n- **Playhead Stacking Fix:** Fixed z-index layering so the blue playhead line and cap always stay cleanly behind the sticky `Sequence` and track headers when scrolling horizontally.",
+    "publishedAt":  "2026-12-26T16:58:59Z",
+    "releaseUrl":  "https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/tag/v1.0.12",
+    "downloadUrl":  "https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/download/v1.0.12/RapidCUT.Setup.1.0.12.exe",
+    "assetName":  "RapidCUT.Setup.1.0.12.exe",
+    "assetSizeBytes":  214994273
 }

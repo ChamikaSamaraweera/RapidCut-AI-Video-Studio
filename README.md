@@ -27,14 +27,14 @@
 
 ## Download & Install
 
-**[Download RapidCUT Setup v1.0.11 (Windows x64)](https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/latest)**
+**[Download RapidCUT Setup v1.0.12 (Windows x64)](https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/latest)**
 
 - **No separate FFmpeg or Python required** — `ffmpeg.exe`, `ffprobe.exe`, and bundled `Noto Sans Sinhala` fonts ship right inside the installer.
 - **Built-in Auto-Updater** — RapidCUT automatically checks this repository on launch and notifies you when a new version is available for one-click download and install.
 
 ---
 
-## What's New in v1.0.11
+## What's New in v1.0.12
 
 - **Premiere Pro-Style Timeline Overhaul** — Vertical timeline panel resize handle, mouse-drag marquee box selection, **Select All** (`Ctrl+A`), multi-clip drag move, Premiere left tool dock (`V/A/B/C/R/H/T`), live 60fps blue SMPTE timecode, `C1 / V2 / V1 | A1 / A2` track stack with per-track resize & target badges, draggable audio volume rubberbands, clip label colors, ruler markers (`M`), Shortcuts modal, and a live stereo `dB` Audio Level Meter.
 - **CapCut-Style Visual Gallery Preview Cards** — Large `4:3` visual cards paused at each effect's signature mid-frame by default and playing smoothly on mouse hover across **Transitions (24)**, **Clip Motion Animations (In / Out / Combo)**, **Text Presets (28)**, and **AI Motion Graphics (18)**.
@@ -83,13 +83,13 @@
 | [AI & Integrations Setup](docs/AI_SETUP.md) | Configuring Local Whisper, ElevenLabs, Gemini, Groq, Claude, OpenAI, Ollama, MCP Server, and Telegram |
 | [Troubleshooting & FAQ](docs/TROUBLESHOOTING.md) | Common questions, Sinhala fonts, GPU export, and update troubleshooting |
 | [Seasonal Banners](docs/SEASONAL_BANNERS.md) | Change or schedule Home Screen banners remotely (`banners.json`) with zero app updates |
-| [Changelog](CHANGELOG.md) | Full release history from `v1.0.0` to `v1.0.11` |
+| [Changelog](CHANGELOG.md) | Full release history from `v1.0.0` to `v1.0.12` |
 
 ---
 
 ## Quick Start
 
-1. Download and run **`RapidCUT Setup 1.0.11.exe`** from the [Releases page](https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/latest).
+1. Download and run **`RapidCUT Setup 1.0.12.exe`** from the [Releases page](https://github.com/ChamikaSamaraweera/RapidCut-AI-Video-Studio/releases/latest).
 2. Launch **RapidCUT** from the Desktop or Start Menu shortcut.
 3. Click **New Project** and choose `9:16` (Reels/Shorts/TikTok), `16:9` (YouTube), `1:1`, `4:5`, `21:9`, or `4K 16:9`.
 4. Drag & drop your videos, images, and audio into the **Media** panel.
