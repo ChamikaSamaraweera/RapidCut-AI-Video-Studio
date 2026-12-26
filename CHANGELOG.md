@@ -1,8 +1,13 @@
-﻿# Changelog
+# Changelog
 
 All notable releases of **RapidCUT â€” AI Video Studio** are documented here.
 
 ---
+
+## [1.0.11] - 2026-12-26
+
+### Fixed
+- **Left Studio Navigation Rail:** Widened the vertical icon rail and clamped tab button labels so longer names like **Transitions** and **Templates** stay cleanly inside their active border boxes with zero overflow.
 
 ## [1.0.10] - 2026-12-26
 
